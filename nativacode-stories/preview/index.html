@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stories NativaCode · Painel</title>
+<link rel="icon" href="../src/assets/brand/simbolo.svg">
+<link rel="stylesheet" href="../src/styles/tokens.css">
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-l">
+    <img src="../src/assets/brand/logo.svg" alt="NativaCode" class="top-logo">
+    <div class="top-title"><b>Stories · 30 dias</b><span>Campanha de aquisição B2B</span></div>
+  </div>
+  <div class="top-progress" id="progress"></div>
+  <div class="top-r">
+    <button class="btn ghost" id="btn-help">Instruções de publicação</button>
+    <a class="btn primary" id="btn-zip-all" href="/api/zip">Baixar campanha (ZIP)</a>
+  </div>
+</header>
+
+<nav class="weeks" id="weeks"></nav>
+<section class="week-intro" id="week-intro"></section>
+<main id="days" class="days"></main>
+
+<dialog id="modal" class="modal">
+  <div class="m-head">
+    <div><span class="m-kicker" id="m-kicker"></span><h2 id="m-title"></h2></div>
+    <div class="m-nav"><button class="btn ghost" id="m-prev">←</button><button class="btn ghost" id="m-next">→</button><button class="btn ghost" id="m-close">Fechar</button></div>
+  </div>
+  <div class="m-body">
+    <div class="m-stage">
+      <div class="m-frame"><iframe id="m-iframe" title="Prévia do story"></iframe></div>
+      <label class="switch"><input type="checkbox" id="m-guides" checked> Mostrar áreas seguras e espaços de figurinha</label>
+    </div>
+    <div class="m-side">
+      <div class="tabs"><button data-tab="edit" class="on">Editar textos</button><button data-tab="pub">Publicação</button></div>
+      <div class="tab" id="tab-edit">
+        <p class="hint">Use <code>*asteriscos*</code> para destacar em ciano. A prévia atualiza enquanto você digita. Edições ficam como rascunho neste navegador até você salvar.</p>
+        <form id="m-form" class="form"></form>
+        <div class="m-actions">
+          <button class="btn primary" id="m-save">Salvar e reexportar PNG</button>
+          <button class="btn" id="m-png">Baixar PNG</button>
+          <button class="btn ghost" id="m-reset">Restaurar texto original</button>
+        </div>
+        <p class="status" id="m-status"></p>
+      </div>
+      <div class="tab hidden" id="tab-pub"></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="help" class="modal help"><div class="m-head"><h2>Instruções de publicação</h2><button class="btn ghost" id="help-close">Fechar</button></div><div id="help-body" class="help-body"></div></dialog>
+<div id="toast" class="toast"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

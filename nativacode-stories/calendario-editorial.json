@@ -1,0 +1,1818 @@
+{
+  "campanha": "NativaCode · 30 dias de Stories",
+  "mensagem_central": "A NativaCode não vende apenas software. Resolve problemas empresariais através da tecnologia.",
+  "slogan": "Tecnologia sob medida no seu bolso.",
+  "formato": "PNG 1080 x 1920 (9:16), 3 Stories por dia, 30 dias",
+  "semanas": [
+    {
+      "n": 1,
+      "titulo": "Identificação de problemas",
+      "objetivo": "Fazer o empresário reconhecer dificuldades que já existem em sua operação."
+    },
+    {
+      "n": 2,
+      "titulo": "Soluções e autoridade",
+      "objetivo": "Mostrar que a NativaCode possui capacidade técnica para resolver problemas empresariais."
+    },
+    {
+      "n": 3,
+      "titulo": "Quebra de objeções",
+      "objetivo": "Reduzir as barreiras que impedem empresários de contratar um desenvolvimento personalizado."
+    },
+    {
+      "n": 4,
+      "titulo": "Desejo e conversão",
+      "objetivo": "Gerar oportunidades comerciais e incentivar o contato direto."
+    }
+  ],
+  "instrucoes": [
+    "Publique sempre na ordem: 01-atencao, 02-desenvolvimento, 03-interacao. Os três formam uma narrativa.",
+    "Envie os PNGs para o celular sem compressão (AirDrop, Google Drive ou cabo). Evite mandar pelo WhatsApp, que reduz a qualidade.",
+    "No Instagram, toque em + → Story, escolha o PNG e não aplique filtros nem zoom: a arte já está em 1080 × 1920.",
+    "Nos Stories de interação, a área vazia abaixo de \"Vote aqui\", \"Responda aqui\" ou \"Toque no link\" é reservada para a figurinha nativa. Não desenhamos enquetes ou botões falsos.",
+    "Enquete: figurinha ENQUETE, cole a pergunta curta e as duas opções indicadas no painel. Posicione sobre a área reservada.",
+    "Caixa de perguntas: figurinha PERGUNTAS, cole o texto do prompt indicado. Posicione sobre a área reservada.",
+    "Link: figurinha LINK, cole a URL indicada (o painel já gera o link do WhatsApp com mensagem pronta) e personalize o texto do botão.",
+    "Responda todas as interações no direct em até 24 horas, com linguagem simples e sem pressão comercial.",
+    "Ao fim de cada semana, salve os melhores Stories nos Destaques: Semana 1 → \"Processos\", Semana 2 → \"Como fazemos\", Semana 3 → \"Dúvidas\", Semana 4 → \"Comece aqui\".",
+    "Marque cada Story como publicado no painel para acompanhar o progresso (fica salvo neste navegador)."
+  ],
+  "regras": [
+    "Não inventar clientes, depoimentos ou resultados financeiros nas respostas.",
+    "Valores e cenários marcados como simulação ou ilustrativos devem continuar sendo tratados assim nas conversas.",
+    "AprovaBox e Navega Fácil são produtos da NativaCode: não apresentá-los como projetos de clientes contratantes.",
+    "Não prometer integração ou economia sem análise técnica do caso."
+  ],
+  "dias": [
+    {
+      "dia": 1,
+      "semana": 1,
+      "semana_titulo": "Identificação de problemas",
+      "tema": "Sua empresa cresceu. Seus processos acompanharam?",
+      "objetivo": "Abrir a campanha provocando a comparação entre crescimento e organização.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d01-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-01/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "Sua empresa cresceu.",
+            "Seus processos acompanharam?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d01-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-01/02-desenvolvimento.png",
+          "layout": "stack",
+          "texto": [
+            "Mais clientes.",
+            "Mais pedidos.",
+            "Mais informações.",
+            "Mais planilhas.",
+            "O crescimento não deveria significar mais desorganização."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d01-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-01/03-interacao.png",
+          "layout": "ask/top",
+          "texto": [
+            "Como você organiza os processos da sua empresa atualmente?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "Como você organiza hoje?",
+            "opcoes": [
+              "Planilhas e WhatsApp",
+              "Sistema de gestão"
+            ]
+          },
+          "orientacao": "Quem votar em \"Planilhas e WhatsApp\": responder no direct perguntando qual parte mais dá trabalho hoje.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 2,
+      "semana": 1,
+      "semana_titulo": "Identificação de problemas",
+      "tema": "O custo das tarefas repetitivas",
+      "objetivo": "Tornar visível o tempo perdido em tarefas manuais pequenas.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d02-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-02/01-atencao.png",
+          "layout": "number",
+          "texto": [
+            "Apenas 30 minutos por dia.",
+            "11h",
+            "por mês."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d02-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-02/02-desenvolvimento.png",
+          "layout": "calc",
+          "texto": [
+            "Uma tarefa manual de 30 minutos por dia:",
+            "30 min por dia",
+            "× 22 dias úteis",
+            "11 h",
+            "por mês, por pessoa",
+            "Agora imagine várias pessoas repetindo esse processo."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d02-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-02/03-interacao.png",
+          "layout": "ask/card",
+          "texto": [
+            "Qual tarefa repetitiva você gostaria de eliminar da sua rotina?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "Qual tarefa você eliminaria?"
+          },
+          "orientacao": "Responder as melhores respostas em Stories nos dias seguintes (sem expor nome da empresa sem autorização).",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 3,
+      "semana": 1,
+      "semana_titulo": "Identificação de problemas",
+      "tema": "Dependência de funcionários",
+      "objetivo": "Mostrar o risco de informações concentradas em uma pessoa.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d03-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-03/01-atencao.png",
+          "layout": "impact/art-top",
+          "texto": [
+            "Se um funcionário faltar amanhã...",
+            "Sua empresa continua funcionando normalmente?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d03-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-03/02-desenvolvimento.png",
+          "layout": "hub",
+          "texto": [
+            "Quando informações importantes ficam concentradas em uma única pessoa, toda a operação pode depender dela.",
+            "Centralizar informações ajuda a reduzir esse risco."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d03-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-03/03-interacao.png",
+          "layout": "ask/split",
+          "texto": [
+            "Sua empresa depende de pessoas específicas para encontrar informações importantes?",
+            "Seja sincero"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "Sua empresa depende de alguém?",
+            "opcoes": [
+              "Sim, bastante",
+              "Não, está organizado"
+            ]
+          },
+          "orientacao": "Para quem votar \"Sim, bastante\": mandar mensagem perguntando qual informação mais fica \"na cabeça\" de alguém.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 4,
+      "semana": 1,
+      "semana_titulo": "Identificação de problemas",
+      "tema": "WhatsApp como sistema de gestão",
+      "objetivo": "Gerar identificação com o uso do WhatsApp para controlar pedidos e documentos.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d04-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-04/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "Seu WhatsApp virou um sistema de gestão?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d04-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-04/02-desenvolvimento.png",
+          "layout": "scatter",
+          "texto": [
+            "Pedidos em uma conversa.",
+            "Orçamentos em outra.",
+            "Documentos em grupos.",
+            "Informações difíceis de encontrar.",
+            "O WhatsApp é uma ferramenta de comunicação. Não precisa ser responsável por toda a sua gestão."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d04-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-04/03-interacao.png",
+          "layout": "ask/bottom",
+          "texto": [
+            "O que você ainda controla pelo WhatsApp?",
+            "Conta pra gente"
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "O que você controla pelo WhatsApp?"
+          },
+          "orientacao": "Respostas comuns (pedidos, orçamentos, agenda) viram pauta para conteúdos futuros.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 5,
+      "semana": 1,
+      "semana_titulo": "Identificação de problemas",
+      "tema": "Nem toda empresa precisa de um aplicativo",
+      "objetivo": "Gerar confiança mostrando que a solução certa pode ser pequena.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d05-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-05/01-atencao.png",
+          "layout": "strike",
+          "texto": [
+            "Nem toda empresa precisa de um",
+            "aplicativo.",
+            "E está tudo bem."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d05-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-05/02-desenvolvimento.png",
+          "layout": "impact/art-top",
+          "texto": [
+            "Às vezes, uma pequena automação pode resolver um grande problema.",
+            "A melhor tecnologia é aquela que resolve a sua necessidade."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d05-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-05/03-interacao.png",
+          "layout": "linkcta",
+          "texto": [
+            "Tem algum processo que gostaria de simplificar?",
+            "Converse com a NativaCode.",
+            "WhatsApp (47) 92006-9763"
+          ],
+          "recurso_interativo": {
+            "tipo": "Link",
+            "url": "https://wa.me/5547920069763?text=Oi!%20Vi%20o%20story%20e%20queria%20simplificar%20um%20processo%20da%20minha%20empresa.",
+            "mensagem_whatsapp": "Oi! Vi o story e queria simplificar um processo da minha empresa."
+          },
+          "orientacao": "Figurinha de link com o texto \"Chamar no WhatsApp\".",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 6,
+      "semana": 1,
+      "semana_titulo": "Identificação de problemas",
+      "tema": "Quanto custa um processo manual?",
+      "objetivo": "Traduzir tempo perdido em custo, deixando claro que é uma simulação.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d06-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-06/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "Quanto custa manter um processo manual?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d06-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-06/02-desenvolvimento.png",
+          "layout": "calc",
+          "texto": [
+            "Simulação ilustrativa",
+            "1 hora por dia",
+            "× 22 dias úteis",
+            "× R$ 30 por hora",
+            "R$ 660",
+            "por mês",
+            "Esse pode ser o custo de apenas uma tarefa repetitiva."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d06-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-06/03-interacao.png",
+          "layout": "ask/top",
+          "texto": [
+            "Você já calculou quanto tempo e dinheiro seus processos manuais consomem?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "Já fez essa conta?",
+            "opcoes": [
+              "Já calculei",
+              "Nunca pensei nisso"
+            ]
+          },
+          "orientacao": "Valores do Story 2 são hipotéticos (simulação). Não citar economia garantida nas respostas.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 7,
+      "semana": 1,
+      "semana_titulo": "Identificação de problemas",
+      "tema": "Devolver tempo ao empresário",
+      "objetivo": "Encerrar a semana conectando tecnologia a tempo livre.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d07-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-07/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "Se você pudesse eliminar uma tarefa da sua rotina...",
+            "Qual seria?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d07-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-07/02-desenvolvimento.png",
+          "layout": "contrast",
+          "texto": [
+            "Tecnologia bem aplicada",
+            "Menos tempo preenchendo planilhas.",
+            "Menos tempo procurando informações.",
+            "Mais tempo para cuidar do seu negócio.",
+            "Tecnologia também significa recuperar tempo."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d07-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-07/03-interacao.png",
+          "layout": "ask/card",
+          "texto": [
+            "Qual tarefa mais toma seu tempo atualmente?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "Qual tarefa mais toma seu tempo?"
+          },
+          "orientacao": "Guardar as respostas: viram exemplos (anônimos) para a semana 4.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 8,
+      "semana": 2,
+      "semana_titulo": "Soluções e autoridade",
+      "tema": "O que é um sistema sob medida?",
+      "objetivo": "Explicar o conceito de software personalizado em linguagem simples.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d08-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-08/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "O que é um sistema sob medida?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d08-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-08/02-desenvolvimento.png",
+          "layout": "definition",
+          "texto": [
+            "sistema sob medida",
+            "sis·te·ma sob me·di·da",
+            "s.m. · o que fazemos",
+            "Software desenvolvido considerando os processos, necessidades e objetivos específicos da sua empresa.",
+            "Sem funcionalidades desnecessárias.",
+            "Sem complicações que não fazem sentido."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d08-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-08/03-interacao.png",
+          "layout": "ask/split",
+          "texto": [
+            "Você sabia que é possível desenvolver um sistema específico para sua empresa?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "Você sabia?",
+            "opcoes": [
+              "Sim",
+              "Não conhecia"
+            ]
+          },
+          "orientacao": "Quem votar \"Não conhecia\": enviar mensagem curta explicando com um exemplo do segmento da pessoa.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 9,
+      "semana": 2,
+      "semana_titulo": "Soluções e autoridade",
+      "tema": "Seu negócio não precisa se adaptar ao sistema",
+      "objetivo": "Inverter a lógica de adaptar a empresa a um software genérico.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d09-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-09/01-atencao.png",
+          "layout": "impact/art-top",
+          "texto": [
+            "Por que sua empresa precisa se adaptar ao sistema?",
+            "E se fosse o contrário?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d09-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-09/02-desenvolvimento.png",
+          "layout": "editorial",
+          "texto": [
+            "Sistemas personalizados são desenvolvidos considerando a realidade da sua operação.",
+            "A tecnologia pode trabalhar a favor dos seus processos."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d09-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-09/03-interacao.png",
+          "layout": "ask/bottom",
+          "texto": [
+            "Seu sistema atual atende todas as necessidades da sua empresa?",
+            "Enquete"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "Seu sistema atende tudo?",
+            "opcoes": [
+              "Sim",
+              "Ainda deixa a desejar"
+            ]
+          },
+          "orientacao": "Para \"Ainda deixa a desejar\": perguntar no direct o que falta no sistema atual.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 10,
+      "semana": 2,
+      "semana_titulo": "Soluções e autoridade",
+      "tema": "Como nasce um projeto na NativaCode?",
+      "objetivo": "Mostrar método e reduzir a sensação de risco.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d10-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-10/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "Tudo começa antes da primeira linha de código."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d10-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-10/02-desenvolvimento.png",
+          "layout": "flow",
+          "texto": [
+            "Como trabalhamos",
+            "Entendimento do problema",
+            "Planejamento",
+            "Desenvolvimento",
+            "Testes",
+            "Implantação",
+            "Cada projeto começa entendendo a realidade do negócio."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d10-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-10/03-interacao.png",
+          "layout": "ask/card",
+          "texto": [
+            "Tem dúvidas sobre como funciona o desenvolvimento de um sistema?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "Pergunte o que quiser"
+          },
+          "orientacao": "Responder em Stories com fundo neutro, uma dúvida por story.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 11,
+      "semana": 2,
+      "semana_titulo": "Soluções e autoridade",
+      "tema": "Demonstração do AprovaBox",
+      "objetivo": "Provar capacidade com um produto real da NativaCode.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d11-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-11/01-atencao.png",
+          "layout": "device/right",
+          "texto": [
+            "AprovaBox",
+            "Imagine criar um orçamento em menos de 2 minutos.",
+            "< 2 min"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d11-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-11/02-desenvolvimento.png",
+          "layout": "features",
+          "texto": [
+            "AprovaBox · produto NativaCode",
+            "Uma solução para simplificar a rotina das oficinas.",
+            "Criação de orçamentos",
+            "Envio por link",
+            "Aprovação pelo cliente",
+            "Acompanhamento do serviço",
+            "Histórico de atendimentos",
+            "Capturas reais do sistema."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d11-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-11/03-interacao.png",
+          "layout": "linkcta",
+          "texto": [
+            "Se conseguimos simplificar esse processo, imagine o que podemos fazer pela sua empresa.",
+            "Conheça nossas soluções."
+          ],
+          "recurso_interativo": {
+            "tipo": "Link",
+            "url": "https://nativacode.com.br/solucoes",
+            "mensagem_whatsapp": null
+          },
+          "orientacao": "Figurinha de link para nativacode.com.br/solucoes com o texto \"Conheça nossas soluções\".",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 12,
+      "semana": 2,
+      "semana_titulo": "Soluções e autoridade",
+      "tema": "Sua empresa na palma da mão",
+      "objetivo": "Despertar o desejo de acompanhar a operação pelo celular.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d12-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-12/01-atencao.png",
+          "layout": "impact/art-top",
+          "texto": [
+            "Você precisa estar na empresa para saber o que acontece nela?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d12-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-12/02-desenvolvimento.png",
+          "layout": "devices",
+          "texto": [
+            "Imagine acompanhar pedidos, clientes, serviços e indicadores diretamente pelo celular.",
+            "Mais informação.",
+            "Mais controle.",
+            "Melhores decisões."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": "Opcional: captura real de um painel desktop em src/assets/real/dia-12-desktop.png (sem ela, a tela do computador mostra só a marca)."
+        },
+        {
+          "id": "d12-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-12/03-interacao.png",
+          "layout": "ask/top",
+          "texto": [
+            "Você consegue acompanhar sua empresa remotamente?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "Acompanha de longe?",
+            "opcoes": [
+              "Sim",
+              "Ainda não"
+            ]
+          },
+          "orientacao": "Para \"Ainda não\": perguntar quais informações a pessoa gostaria de ver pelo celular.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 13,
+      "semana": 2,
+      "semana_titulo": "Soluções e autoridade",
+      "tema": "Bastidores da NativaCode",
+      "objetivo": "Humanizar a marca e mostrar o cuidado do processo.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d13-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-13/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "Por trás de cada sistema existe muito mais do que código."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d13-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-13/02-desenvolvimento.png",
+          "layout": "photo",
+          "texto": [
+            "Planejamento, requisitos, desenvolvimento, testes e cuidado com cada detalhe.",
+            "Planejamento",
+            "Requisitos",
+            "Desenvolvimento",
+            "Testes",
+            "Detalhes"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": "OBRIGATÓRIO: foto real do ambiente de trabalho (vertical, mín. 900 px de largura) em src/assets/real/dia-13-bastidores.jpg. Alternativa: publicar um vídeo real e usar este layout só como capa."
+        },
+        {
+          "id": "d13-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-13/03-interacao.png",
+          "layout": "brand",
+          "texto": [
+            "Nosso trabalho é transformar necessidades reais em soluções digitais.",
+            "Tecnologia sob medida no seu bolso."
+          ],
+          "recurso_interativo": null,
+          "orientacao": "Story institucional. Sugestão: adicionar figurinha de menção @nativacode ou reação com emoji.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 14,
+      "semana": 2,
+      "semana_titulo": "Soluções e autoridade",
+      "tema": "Tecnologia sem complicações",
+      "objetivo": "Combater o medo de sistemas difíceis.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d14-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-14/01-atencao.png",
+          "layout": "impact/center",
+          "texto": [
+            "Tecnologia não precisa ser complicada."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d14-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-14/02-desenvolvimento.png",
+          "layout": "device/left",
+          "texto": [
+            "Um bom sistema precisa facilitar a rotina.",
+            "Interfaces intuitivas",
+            "Informações organizadas",
+            "Processos simplificados"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": "Usa captura real do Navega Fácil (produto da NativaCode). Pode ser trocada por outra interface real."
+        },
+        {
+          "id": "d14-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-14/03-interacao.png",
+          "layout": "linkcta",
+          "texto": [
+            "Quer simplificar algum processo da sua empresa?",
+            "Vamos conversar.",
+            "WhatsApp (47) 92006-9763"
+          ],
+          "recurso_interativo": {
+            "tipo": "Link",
+            "url": "https://wa.me/5547920069763?text=Oi!%20Quero%20simplificar%20um%20processo%20da%20minha%20empresa.",
+            "mensagem_whatsapp": "Oi! Quero simplificar um processo da minha empresa."
+          },
+          "orientacao": "Figurinha de link com o texto \"Falar no WhatsApp\".",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 15,
+      "semana": 3,
+      "semana_titulo": "Quebra de objeções",
+      "tema": "Software não é só para grandes empresas",
+      "objetivo": "Derrubar a ideia de que software sob medida é só para empresas grandes.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d15-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-15/01-atencao.png",
+          "layout": "answer",
+          "texto": [
+            "Software personalizado é só para grandes empresas?",
+            "Não."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d15-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-15/02-desenvolvimento.png",
+          "layout": "editorial/noquote",
+          "texto": [
+            "Pequenas empresas também podem começar com soluções específicas.",
+            "Resolvendo um problema de cada vez.",
+            "Não é necessário desenvolver um sistema gigantesco."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d15-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-15/03-interacao.png",
+          "layout": "ask/split",
+          "texto": [
+            "Você imaginava que sistemas personalizados também poderiam atender pequenas empresas?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "Você imaginava?",
+            "opcoes": [
+              "Sim",
+              "Achava que não"
+            ]
+          },
+          "orientacao": "Não citar valores nas respostas; convidar para conversa sobre o caso específico.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 16,
+      "semana": 3,
+      "semana_titulo": "Quebra de objeções",
+      "tema": "Quanto custa desenvolver um sistema?",
+      "objetivo": "Responder com transparência sobre o que define o investimento.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d16-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-16/01-atencao.png",
+          "layout": "question",
+          "texto": [
+            "Quanto custa um sistema personalizado?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d16-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-16/02-desenvolvimento.png",
+          "layout": "factors",
+          "texto": [
+            "O investimento depende do que precisa ser resolvido.",
+            "Complexidade",
+            "Funcionalidades",
+            "Integrações",
+            "Necessidades da empresa",
+            "Cada projeto possui um escopo diferente."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d16-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-16/03-interacao.png",
+          "layout": "linkcta",
+          "texto": [
+            "Tem curiosidade sobre quanto custaria uma solução para sua empresa?",
+            "Envie uma mensagem para a NativaCode.",
+            "WhatsApp (47) 92006-9763"
+          ],
+          "recurso_interativo": {
+            "tipo": "Link",
+            "url": "https://wa.me/5547920069763?text=Oi!%20Queria%20entender%20quanto%20custaria%20uma%20solu%C3%A7%C3%A3o%20para%20a%20minha%20empresa.",
+            "mensagem_whatsapp": "Oi! Queria entender quanto custaria uma solução para a minha empresa."
+          },
+          "orientacao": "Também funciona sem figurinha: pedir para responder o story. Não divulgar preços em Stories.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 17,
+      "semana": 3,
+      "semana_titulo": "Quebra de objeções",
+      "tema": "Integração entre sistemas",
+      "objetivo": "Mostrar que é possível aproveitar ferramentas existentes.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d17-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-17/01-atencao.png",
+          "layout": "impact/center",
+          "texto": [
+            "Preciso abandonar os sistemas que já utilizo?",
+            "Nem sempre."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d17-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-17/02-desenvolvimento.png",
+          "layout": "integration",
+          "texto": [
+            "Em muitos casos, é possível integrar ferramentas existentes e automatizar a troca de informações.",
+            "Menos digitação duplicada.",
+            "Menos retrabalho.",
+            "Mais organização.",
+            "Cada integração depende de uma análise técnica das ferramentas envolvidas."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d17-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-17/03-interacao.png",
+          "layout": "ask/bottom",
+          "texto": [
+            "Você utiliza sistemas diferentes que não conversam entre si?",
+            "Enquete"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "Seus sistemas conversam?",
+            "opcoes": [
+              "Sim",
+              "Não"
+            ]
+          },
+          "orientacao": "Lembrete: não prometer integração antes de analisar as ferramentas da pessoa.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 18,
+      "semana": 3,
+      "semana_titulo": "Quebra de objeções",
+      "tema": "Facilidade de utilização",
+      "objetivo": "Responder ao medo de a equipe não se adaptar.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d18-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-18/01-atencao.png",
+          "layout": "impact/art-top",
+          "texto": [
+            "E se meus funcionários não conseguirem utilizar o sistema?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d18-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-18/02-desenvolvimento.png",
+          "layout": "pillars",
+          "texto": [
+            "Uma solução bem planejada considera quem vai utilizá-la diariamente.",
+            "Interfaces intuitivas Pensadas para quem usa todo dia.",
+            "Treinamento A equipe aprende com calma.",
+            "Acompanhamento Ajustes durante a adaptação."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d18-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-18/03-interacao.png",
+          "layout": "ask/card",
+          "texto": [
+            "Qual sua maior preocupação ao implementar uma nova tecnologia?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "Qual sua maior preocupação?"
+          },
+          "orientacao": "As preocupações recebidas ajudam a planejar os conteúdos de objeção.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 19,
+      "semana": 3,
+      "semana_titulo": "Quebra de objeções",
+      "tema": "Suporte após a entrega",
+      "objetivo": "Mostrar que o relacionamento continua depois da entrega.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d19-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-19/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "O sistema ficou pronto.",
+            "E agora?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d19-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-19/02-desenvolvimento.png",
+          "layout": "timeline",
+          "texto": [
+            "A entrega não precisa ser o fim do relacionamento.",
+            "Entrega",
+            "Suporte",
+            "Manutenção",
+            "Melhorias",
+            "Evolução",
+            "A tecnologia pode acompanhar o crescimento da empresa."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d19-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-19/03-interacao.png",
+          "layout": "brand/lock-top",
+          "texto": [
+            "Aqui, acreditamos em construir soluções e relacionamentos.",
+            "Conheça a NativaCode.",
+            "Tecnologia sob medida no seu bolso."
+          ],
+          "recurso_interativo": null,
+          "orientacao": "Opcional: figurinha de link para nativacode.com.br ou menção @nativacode.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 20,
+      "semana": 3,
+      "semana_titulo": "Quebra de objeções",
+      "tema": "Não preciso saber exatamente o que quero",
+      "objetivo": "Tirar do cliente a obrigação de chegar com um projeto pronto.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d20-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-20/01-atencao.png",
+          "layout": "impact/art-top",
+          "texto": [
+            "Você não precisa ter um projeto pronto na cabeça."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d20-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-20/02-desenvolvimento.png",
+          "layout": "transform",
+          "texto": [
+            "Você só precisa conhecer o problema.",
+            "O seu problema",
+            "Entendemos os processos",
+            "Identificamos possibilidades",
+            "Requisitos claros",
+            "Nós ajudamos a transformar necessidades em requisitos."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d20-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-20/03-interacao.png",
+          "layout": "ask/split",
+          "texto": [
+            "Tem um problema, mas não sabe qual seria a solução?",
+            "Conta para a gente."
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "Qual é o problema?"
+          },
+          "orientacao": "Responder no direct com uma pergunta de aprofundamento, sem vender na primeira mensagem.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 21,
+      "semana": 3,
+      "semana_titulo": "Quebra de objeções",
+      "tema": "Os limites das planilhas",
+      "objetivo": "Mostrar quando a planilha deixa de ser suficiente.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d21-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-21/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "O Excel não é o problema."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d21-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-21/02-desenvolvimento.png",
+          "layout": "sheets",
+          "texto": [
+            "O problema começa quando um único processo precisa de várias planilhas, versões diferentes e controles manuais.",
+            "pedidos.xlsx",
+            "pedidos_v2.xlsx",
+            "pedidos_FINAL.xlsx",
+            "pedidos_FINAL_agora_vai.xlsx",
+            "Talvez sua empresa não precise de uma planilha melhor.",
+            "Talvez precise de um processo melhor."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d21-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-21/03-interacao.png",
+          "layout": "ask/top",
+          "texto": [
+            "As planilhas ainda atendem todas as necessidades da sua empresa?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "As planilhas dão conta?",
+            "opcoes": [
+              "Sim",
+              "Já estão complicando"
+            ]
+          },
+          "orientacao": "Para \"Já estão complicando\": perguntar quantas planilhas a pessoa usa em um processo.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 22,
+      "semana": 4,
+      "semana_titulo": "Desejo e conversão",
+      "tema": "Antes e depois da automação",
+      "objetivo": "Criar desejo pela operação organizada (cenário ilustrativo).",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d22-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-22/01-atencao.png",
+          "layout": "impact/art-top",
+          "texto": [
+            "Como seria sua empresa com menos tarefas manuais?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d22-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-22/02-desenvolvimento.png",
+          "layout": "compare",
+          "texto": [
+            "Cenário ilustrativo",
+            "Antes",
+            "Informações espalhadas",
+            "Atualizações manuais",
+            "Retrabalho",
+            "Dificuldade de acompanhamento",
+            "Com uma solução adequada",
+            "Informações centralizadas",
+            "Processos automatizados",
+            "Melhor acompanhamento",
+            "Mais organização"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d22-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-22/03-interacao.png",
+          "layout": "ask/card",
+          "texto": [
+            "Qual dessas mudanças faria mais diferença na sua empresa?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "Qual mudança faria mais diferença?"
+          },
+          "orientacao": "Cenário ilustrativo: não prometer resultados nas respostas.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 23,
+      "semana": 4,
+      "semana_titulo": "Desejo e conversão",
+      "tema": "Sua empresa está preparada para crescer?",
+      "objetivo": "Conectar organização de hoje ao crescimento de amanhã.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d23-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-23/01-atencao.png",
+          "layout": "number/stacked",
+          "texto": [
+            "E se amanhã sua empresa recebesse",
+            "2×",
+            "o dobro de clientes?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d23-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-23/02-desenvolvimento.png",
+          "layout": "editorial/noquote",
+          "texto": [
+            "Seus processos suportariam esse crescimento?",
+            "Ou você teria mais...",
+            "planilhas",
+            "mensagens",
+            "atrasos",
+            "retrabalho",
+            "Organizar hoje pode facilitar o crescimento de amanhã."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d23-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-23/03-interacao.png",
+          "layout": "ask/bottom",
+          "texto": [
+            "Qual é o maior gargalo para o crescimento da sua empresa?",
+            "Conta pra gente"
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "Qual é o maior gargalo?"
+          },
+          "orientacao": "Gargalos citados são ótimos ganchos para propor uma conversa de diagnóstico.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 24,
+      "semana": 4,
+      "semana_titulo": "Desejo e conversão",
+      "tema": "Gestão ou resolução de problemas?",
+      "objetivo": "Mostrar o ganho de controle e convidar para conversa.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d24-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-24/01-atencao.png",
+          "layout": "split",
+          "texto": [
+            "Você gerencia sua empresa...",
+            "Ou passa o dia apagando incêndios?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d24-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-24/02-desenvolvimento.png",
+          "layout": "pillars",
+          "texto": [
+            "O que ajuda o empresário a tomar decisões:",
+            "Informações centralizadas",
+            "Processos organizados",
+            "Indicadores acessíveis",
+            "Menos improviso. Mais controle."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d24-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-24/03-interacao.png",
+          "layout": "linkcta",
+          "texto": [
+            "Quer entender quais processos da sua empresa podem ser melhorados?",
+            "Agende uma conversa com a NativaCode.",
+            "WhatsApp (47) 92006-9763"
+          ],
+          "recurso_interativo": {
+            "tipo": "Link",
+            "url": "https://wa.me/5547920069763?text=Oi!%20Quero%20agendar%20uma%20conversa%20sobre%20os%20processos%20da%20minha%20empresa.",
+            "mensagem_whatsapp": "Oi! Quero agendar uma conversa sobre os processos da minha empresa."
+          },
+          "orientacao": "Figurinha de link com o texto \"Agendar conversa\".",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 25,
+      "semana": 4,
+      "semana_titulo": "Desejo e conversão",
+      "tema": "Comece pequeno",
+      "objetivo": "Reduzir a barreira de entrada com a ideia de evolução por etapas.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d25-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-25/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "Seu sistema não precisa nascer gigante."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d25-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-25/02-desenvolvimento.png",
+          "layout": "stairs",
+          "texto": [
+            "Comece pelo problema mais importante.",
+            "Resolva uma necessidade.",
+            "Valide a solução.",
+            "Evolua com a empresa.",
+            "Tecnologia também pode ser construída por etapas."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d25-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-25/03-interacao.png",
+          "layout": "ask/split",
+          "texto": [
+            "Você prefere começar com uma solução focada no essencial?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Enquete",
+            "pergunta": "Como prefere começar?",
+            "opcoes": [
+              "Sim, faz sentido",
+              "Quero algo completo"
+            ]
+          },
+          "orientacao": "As duas respostas abrem conversa: escopo enxuto ou projeto completo planejado em fases.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 26,
+      "semana": 4,
+      "semana_titulo": "Desejo e conversão",
+      "tema": "Apresentação do Navega Fácil",
+      "objetivo": "Mostrar um produto próprio para um segmento específico, sem afirmar clientes ou resultados.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d26-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-26/01-atencao.png",
+          "layout": "impact/art-top",
+          "texto": [
+            "Problemas específicos merecem soluções específicas."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d26-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-26/02-desenvolvimento.png",
+          "layout": "device/right",
+          "texto": [
+            "Navega Fácil",
+            "Uma plataforma desenvolvida para a gestão de marinas.",
+            "Um exemplo de como a tecnologia pode atender necessidades de segmentos específicos."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": "Usa captura real do Navega Fácil (já publicada no site). Não citar clientes ativos ou resultados."
+        },
+        {
+          "id": "d26-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-26/03-interacao.png",
+          "layout": "editorial/centered",
+          "texto": [
+            "Independentemente do segmento, podemos estudar os processos da sua empresa e desenvolver uma solução personalizada.",
+            "Conheça a NativaCode."
+          ],
+          "recurso_interativo": null,
+          "orientacao": "Opcional: figurinha de link para nativacode.com.br/projetos.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 27,
+      "semana": 4,
+      "semana_titulo": "Desejo e conversão",
+      "tema": "Quem está por trás da NativaCode?",
+      "objetivo": "Gerar confiança com a pessoa por trás da marca.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d27-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-27/01-atencao.png",
+          "layout": "founder",
+          "texto": [
+            "Prazer, Gustavo.",
+            "Fundador da NativaCode."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": "Usa a foto real do fundador publicada no site. Para trocar por uma foto profissional nova, substitua src/assets/img/gustavo.jpg."
+        },
+        {
+          "id": "d27-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-27/02-desenvolvimento.png",
+          "layout": "bio",
+          "texto": [
+            "6+",
+            "anos desenvolvendo software",
+            "Desenvolvedor de software apaixonado por transformar problemas reais em soluções tecnológicas.",
+            "Criei a NativaCode para aproximar a tecnologia das necessidades das empresas.",
+            "Gustavo · Fundador"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d27-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-27/03-interacao.png",
+          "layout": "ask/avatar",
+          "texto": [
+            "Gustavo",
+            "FUNDADOR · NATIVACODE",
+            "Quero conhecer o seu negócio.",
+            "Me conta: qual processo da sua empresa você gostaria de melhorar?"
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "Qual processo você quer melhorar?"
+          },
+          "orientacao": "Responder pessoalmente, em primeira pessoa, assinando como Gustavo.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 28,
+      "semana": 4,
+      "semana_titulo": "Desejo e conversão",
+      "tema": "Uma software house da sua região",
+      "objetivo": "Usar a proximidade regional como diferencial.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d28-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-28/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "Sua empresa é de Blumenau ou região?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d28-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-28/02-desenvolvimento.png",
+          "layout": "brand/lock-top",
+          "texto": [
+            "Uma software house de Blumenau especializada em:",
+            "Sistemas personalizados",
+            "Aplicativos",
+            "Automação de processos",
+            "Tecnologia próxima de você e do seu negócio.",
+            "Tecnologia sob medida no seu bolso."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d28-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-28/03-interacao.png",
+          "layout": "linkcta",
+          "texto": [
+            "Vamos conversar sobre as necessidades da sua empresa?",
+            "Agende um diagnóstico inicial gratuito.",
+            "WhatsApp (47) 92006-9763"
+          ],
+          "recurso_interativo": {
+            "tipo": "Link",
+            "url": "https://wa.me/5547920069763?text=Oi!%20Quero%20agendar%20o%20diagn%C3%B3stico%20inicial%20gratuito.",
+            "mensagem_whatsapp": "Oi! Quero agendar o diagnóstico inicial gratuito."
+          },
+          "orientacao": "Alternativa de link: nativacode.com.br/diagnostico.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 29,
+      "semana": 4,
+      "semana_titulo": "Desejo e conversão",
+      "tema": "Identificação de oportunidades",
+      "objetivo": "Fazer o empresário apontar a própria dor e iniciar conversa.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d29-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-29/01-atencao.png",
+          "layout": "question/bottom",
+          "texto": [
+            "Qual desses processos mais atrapalha sua empresa?"
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d29-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-29/02-desenvolvimento.png",
+          "layout": "grid",
+          "texto": [
+            "Gestão de pedidos",
+            "Controle de estoque",
+            "Criação de orçamentos",
+            "Atendimento ao cliente",
+            "Organização de informações",
+            "Tarefas administrativas",
+            "Escolha um e guarde para o próximo story."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d29-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-29/03-interacao.png",
+          "layout": "ask/card",
+          "texto": [
+            "Conta para a gente qual é a sua maior dificuldade.",
+            "Vamos avaliar como a tecnologia pode ajudar."
+          ],
+          "recurso_interativo": {
+            "tipo": "Caixa de perguntas",
+            "texto": "Qual é a sua maior dificuldade?"
+          },
+          "orientacao": "Toda resposta recebe retorno no direct em até 24 h.",
+          "imagem_real": null
+        }
+      ]
+    },
+    {
+      "dia": 30,
+      "semana": 4,
+      "semana_titulo": "Desejo e conversão",
+      "tema": "Convite comercial",
+      "objetivo": "Fechar a campanha com um convite claro e sem pressão.",
+      "publicacao": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+      "stories": [
+        {
+          "id": "d30-s1",
+          "ordem": 1,
+          "funcao": "Atenção",
+          "arquivo": "exports/dia-30/01-atencao.png",
+          "layout": "impact/art-bottom",
+          "texto": [
+            "Sua empresa não precisa continuar trabalhando da mesma maneira."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d30-s2",
+          "ordem": 2,
+          "funcao": "Desenvolvimento",
+          "arquivo": "exports/dia-30/02-desenvolvimento.png",
+          "layout": "editorial",
+          "texto": [
+            "Imagine processos mais organizados, menos tarefas manuais e mais tempo para desenvolver seu negócio.",
+            "A NativaCode desenvolve soluções personalizadas para a sua realidade."
+          ],
+          "recurso_interativo": null,
+          "orientacao": null,
+          "imagem_real": null
+        },
+        {
+          "id": "d30-s3",
+          "ordem": 3,
+          "funcao": "Interação",
+          "arquivo": "exports/dia-30/03-interacao.png",
+          "layout": "finale",
+          "texto": [
+            "Vamos transformar seu problema em uma solução?",
+            "Agende uma conversa inicial gratuita e sem compromisso.",
+            "Tecnologia sob medida no seu bolso."
+          ],
+          "recurso_interativo": {
+            "tipo": "Link",
+            "url": "https://wa.me/5547920069763?text=Oi!%20Quero%20agendar%20uma%20conversa%20inicial%20com%20a%20NativaCode.",
+            "mensagem_whatsapp": "Oi! Quero agendar uma conversa inicial com a NativaCode."
+          },
+          "orientacao": "Último story da campanha. Fixar nos Destaques \"Comece aqui\".",
+          "imagem_real": null
+        }
+      ]
+    }
+  ]
+}

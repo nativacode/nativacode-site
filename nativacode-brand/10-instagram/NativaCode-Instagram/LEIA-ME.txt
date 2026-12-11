@@ -1,0 +1,31 @@
+NATIVACODE · ORGANIZAÇÃO DO INSTAGRAM
+
+ORDEM DOS DESTAQUES
+  Quem somos  →  AprovaBox  →  Navega Fácil  →  LarFinance
+  (as pastas já estão nessa ordem)
+
+COMO MONTAR CADA DESTAQUE
+  1. Publique os 4 stories da pasta em sequência (story-1 a story-4).
+  2. No story-4, adicione o sticker de LINK no espaço vazio acima do card:
+       AprovaBox     → https://aprovabox.nativacode.com.br
+       Navega Fácil  → https://navegafácil.com
+       LarFinance    → https://nativacode.com.br
+  3. Toque em "Destacar" e salve num destaque novo com o nome do projeto.
+  4. Editar destaque → Editar capa → escolha o arquivo capa-destaque.png.
+     O Instagram recorta um círculo no centro; a logo já está centralizada.
+
+PERFIL
+  Categoria: troque "Entrepreneur" por "Empresa de software"
+             (Editar perfil → Categoria).
+  Bio (cabe nos 150 caracteres):
+    Software sob medida · Blumenau/SC
+    Apps, sistemas e automações
+    Criadores do AprovaBox e do Navega Fácil
+    Fale com quem programa ↓
+  Link: nativacode.com.br
+
+ARQUIVOS
+  Stories: 1080×1920 px. O texto fica fora das áreas que o Instagram
+  cobre no topo e embaixo.
+  Para mudar algum texto, peça para gerar de novo
+  (gerador em nativacode-brand/10-instagram/gerar.mjs).

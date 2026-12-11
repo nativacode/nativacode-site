@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080">
+<title>Story · NativaCode</title>
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/story.css">
+<link rel="stylesheet" href="styles/templates.css">
+<style>html,body{width:1080px;height:1920px;overflow:hidden}</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="module">
+// Uso: story.html?dia=1&s=1[&guides=1][&draft=1]
+// draft=1 aplica edições não salvas do painel (localStorage).
+import { renderStory, fitText, checkAssets } from './components/render.js';
+import { loadCampaign } from './data/load.js';
+
+const q = new URLSearchParams(location.search);
+const dia = +q.get('dia') || 1, n = +q.get('s') || 1;
+const camp = await loadCampaign({ draft: q.has('draft') });
+const day = camp.dias.find((d) => d.dia === dia);
+const story = day.stories[n - 1];
+const assets = await checkAssets([story]);
+const root = document.getElementById('root');
+root.innerHTML = renderStory(story, { assets, guides: q.has('guides') });
+await document.fonts.ready;
+await Promise.all([...root.querySelectorAll('img')].map((i) => i.complete ? 0 : new Promise((r) => { i.onload = i.onerror = r; })));
+fitText(root);
+window.__ready = true;
+</script>
+</body>
+</html>

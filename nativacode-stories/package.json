@@ -1,0 +1,22 @@
+{
+  "name": "nativacode-stories",
+  "private": true,
+  "type": "module",
+  "description": "Campanha de 30 dias de Stories da NativaCode: artes em HTML/CSS/SVG exportadas em PNG 1080x1920.",
+  "scripts": {
+    "painel": "node scripts/server.mjs",
+    "exportar": "node scripts/export.mjs",
+    "exportar:dia": "node scripts/export.mjs --dia",
+    "zip": "node scripts/zip.mjs",
+    "calendario": "node scripts/calendar.mjs",
+    "qa": "node scripts/qa.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "^5.3.1",
+    "jszip": "^3.10.2",
+    "playwright-core": "^1.66.0"
+  }
+}

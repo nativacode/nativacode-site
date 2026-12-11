@@ -1,0 +1,31 @@
+{
+  "horario": "Publique os três Stories do dia juntos, em sequência (1 → 2 → 3), de preferência entre 11h30 e 12h30 ou entre 18h e 19h30. Mantenha o mesmo horário ao longo da semana.",
+  "geral": [
+    "Publique sempre na ordem: 01-atencao, 02-desenvolvimento, 03-interacao. Os três formam uma narrativa.",
+    "Envie os PNGs para o celular sem compressão (AirDrop, Google Drive ou cabo). Evite mandar pelo WhatsApp, que reduz a qualidade.",
+    "No Instagram, toque em + → Story, escolha o PNG e não aplique filtros nem zoom: a arte já está em 1080 × 1920.",
+    "Nos Stories de interação, a área vazia abaixo de \"Vote aqui\", \"Responda aqui\" ou \"Toque no link\" é reservada para a figurinha nativa. Não desenhamos enquetes ou botões falsos.",
+    "Enquete: figurinha ENQUETE, cole a pergunta curta e as duas opções indicadas no painel. Posicione sobre a área reservada.",
+    "Caixa de perguntas: figurinha PERGUNTAS, cole o texto do prompt indicado. Posicione sobre a área reservada.",
+    "Link: figurinha LINK, cole a URL indicada (o painel já gera o link do WhatsApp com mensagem pronta) e personalize o texto do botão.",
+    "Responda todas as interações no direct em até 24 horas, com linguagem simples e sem pressão comercial.",
+    "Ao fim de cada semana, salve os melhores Stories nos Destaques: Semana 1 → \"Processos\", Semana 2 → \"Como fazemos\", Semana 3 → \"Dúvidas\", Semana 4 → \"Comece aqui\".",
+    "Marque cada Story como publicado no painel para acompanhar o progresso (fica salvo neste navegador)."
+  ],
+  "regras": [
+    "Não inventar clientes, depoimentos ou resultados financeiros nas respostas.",
+    "Valores e cenários marcados como simulação ou ilustrativos devem continuar sendo tratados assim nas conversas.",
+    "AprovaBox e Navega Fácil são produtos da NativaCode: não apresentá-los como projetos de clientes contratantes.",
+    "Não prometer integração ou economia sem análise técnica do caso."
+  ],
+  "rotulos": {
+    "atencao": "Atenção",
+    "desenvolvimento": "Desenvolvimento",
+    "interacao": "Interação"
+  },
+  "interacoes": {
+    "enquete": "Enquete",
+    "perguntas": "Caixa de perguntas",
+    "link": "Link (WhatsApp/site)"
+  }
+}
