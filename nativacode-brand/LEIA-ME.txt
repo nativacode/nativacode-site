@@ -21,6 +21,9 @@ PASTAS
   07-adesivo-carro   @nativacode (proporção do adesivo de 60x15 cm)
   08-cores           paleta
   09-fontes          Sora e JetBrains Mono (licença OFL, uso livre)
+  png                os mesmos arquivos em PNG, fundo transparente
+                     (lado maior 2048px; ícones 1024px).
+                     Para gerar de novo: node nativacode-brand/gerar-png.mjs
 
 CAMADAS
   Cada SVG tem grupos nomeados: "simbolo", "wordmark", "slogan" e "fundo".
