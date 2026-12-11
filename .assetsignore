@@ -2,7 +2,14 @@
 .claude
 .DS_Store
 .assetsignore
+.env
+.env.example
 wrangler.jsonc
+package.json
 *.md
+src
+scripts
+node_modules
 nativacode-brand
 documentos
+nativacode-stories

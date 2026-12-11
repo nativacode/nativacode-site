@@ -1,3 +1,5 @@
 .DS_Store
 PLANEJAMENTO-SITE.md
 CONTEUDO.md
+.env
+node_modules

@@ -1,46 +1,63 @@
 # NativaCode
 
-> Software house de Blumenau (SC), Brasil. Desenvolve sistemas web, aplicativos iOS e Android, integrações e automações sob medida para empresas de todos os portes, do varejo à indústria. Atende presencialmente em Blumenau e no Vale do Itajaí e online no Brasil todo. Slogan: "Tecnologia que resolve".
+> Software house de Blumenau (SC), Brasil. Desenvolve aplicativos iOS e Android, sistemas web, SaaS, sites, integrações e automações sob medida para empresas que querem crescer, do varejo à indústria. Atende presencialmente em Blumenau e no Vale do Itajaí e online no Brasil todo. Slogan: "Tecnologia que resolve".
 
-Fundador: Gustavo Stelle Cunha. O cliente fala direto com quem desenvolve o sistema.
+Fundador: Gustavo Stelle Cunha, desenvolve software há mais de seis anos. O cliente fala direto com quem desenvolve o sistema.
 
 ## Serviços
 
-- Sistemas web sob medida: pedidos, estoque, agenda e financeiro num lugar só, no computador e no celular.
-- Aplicativos iOS e Android, publicados na App Store e no Google Play.
-- Integrações e automações: ERP, CRM, WhatsApp, planilhas e APIs trocando dados sem digitação manual. Integra qualquer sistema com API, banco de dados ou exportação de arquivo, inclusive ERPs como Totvs e SAP e sistemas legados sem documentação.
+- [Aplicativos iOS e Android](https://nativacode.com.br/desenvolvimento-de-aplicativos): Coloque sua empresa no bolso dos seus clientes, crie novos canais de venda e ofereça uma experiência com a sua marca.
+- [Sistemas web sob medida](https://nativacode.com.br/desenvolvimento-de-sistemas): Tire a operação de planilhas e mensagens soltas: pedidos, estoque, agenda e financeiro num lugar só, no computador e no celular.
+- [Automação de processos](https://nativacode.com.br/automacao-de-processos): Recupere horas da sua semana eliminando tarefas repetitivas que poderiam acontecer automaticamente.
+- [Desenvolvimento de SaaS](https://nativacode.com.br/desenvolvimento-de-saas): Transforme o conhecimento do seu negócio num software vendido por assinatura, com várias empresas usando a mesma plataforma.
+- [Sites profissionais](https://nativacode.com.br/desenvolvimento-de-sites): Um site rápido, encontrado no Google e pensado para transformar visita em conversa no WhatsApp.
+- [Integração de sistemas](https://nativacode.com.br/integracao-de-sistemas): Faça ERP, CRM, loja virtual, planilhas e WhatsApp trocarem informação sozinhos e acabe com a digitação dupla.
+- Consultoria tecnológica: a reunião inicial, sem custo, avalia se vale a pena um sistema novo, um sistema pronto, uma integração ou só arrumar o processo.
+
+## Segmentos
+
+- [Oficinas mecânicas e auto elétricas](https://nativacode.com.br/solucoes/oficinas-mecanicas)
+- [Marinas e operações náuticas](https://nativacode.com.br/solucoes/marinas)
+- [Confeitarias e padarias](https://nativacode.com.br/solucoes/confeitarias)
+- [Clínicas e consultórios](https://nativacode.com.br/solucoes/clinicas)
+- [Indústrias](https://nativacode.com.br/solucoes/industrias)
+- [Prestadores de serviços](https://nativacode.com.br/solucoes/prestadores-de-servicos)
 
 ## Como funciona
 
-1. Reunião inicial sem custo e sem compromisso, presencial, por chamada ou WhatsApp. Às vezes a resposta é que não vale a pena fazer um sistema.
-2. Proposta por escrito com preço fechado em até 48h.
-3. Primeira versão funcionando em 2 a 3 semanas.
-4. Entrega com treinamento, suporte e 90 dias de garantia contra erros no que foi construído.
+1. Diagnóstico: reunião inicial sem custo e sem compromisso, presencial, por chamada ou WhatsApp.
+2. Planejamento: o que entra na primeira versão e como o sistema conversa com o que a empresa já usa.
+3. Proposta por escrito com preço fechado em até 48h.
+4. Desenvolvimento: primeira versão funcionando em 2 a 3 semanas.
+5. Entrega com treinamento e 90 dias de garantia contra erros no que foi construído.
+6. Evolução: suporte mensal ou por chamado.
+
+Ferramenta gratuita: [diagnóstico de digitalização](https://nativacode.com.br/diagnostico), com nível de maturidade digital e estimativa de horas economizáveis.
 
 ## Preço
 
-Não há tabela. O preço é fechado antes de começar e pago por etapa entregue. Vai de uma automação pontual, a partir de R$ 3 mil, a sistemas que rodam a operação inteira, orçados depois da conversa. O código e os dados pertencem ao cliente, e os dados são tratados conforme a LGPD. A NativaCode assina acordo de confidencialidade (NDA) quando o cliente pede.
+Não há tabela. O preço é fechado antes de começar e pago por etapa entregue. Vai de uma automação pontual, a partir de R$ 3 mil, a sistemas que rodam a operação inteira, orçados depois da conversa. Sistema sob medida não tem mensalidade de licença. O código e os dados pertencem ao cliente, e os dados são tratados conforme a LGPD. A NativaCode assina acordo de confidencialidade (NDA) quando o cliente pede. Todo projeto tem contrato e nota fiscal.
 
 ## Produtos próprios
 
-A NativaCode desenvolve e mantém no ar produtos próprios, além dos projetos sob medida para clientes.
+### AprovaBox (no ar)
 
-### Navega Fácil
+Orçamento montado no celular, aprovado pelo cliente por link no WhatsApp e acompanhado até a entrega, com estoque e Pix. Segmento: Oficinas mecânicas e auto elétricas.
 
-Sistema de gestão de marinas desenvolvido pela NativaCode em Kotlin Multiplatform. O cliente da marina agenda navegações pelo celular com previsão do tempo; o pátio registra descida e subida das embarcações, fotos e consumo; o gestor fecha o caixa e acompanha estoque, mensalidades e relatórios. Publicado na App Store e no Google Play; a versão desktop é liberada no contrato.
+- [Estudo de caso](https://nativacode.com.br/projetos/aprovabox)
+- [Abrir o AprovaBox](https://aprovabox.nativacode.com.br)
 
-- [Site do Navega Fácil](https://xn--navegafcil-y4a.com)
+### Navega Fácil (no ar)
+
+Agenda de navegações, operação de pátio, combustível, caixa e relatórios da marina num sistema só, no celular e no computador. Segmento: Marinas e operações náuticas.
+
+- [Estudo de caso](https://nativacode.com.br/projetos/navega-facil)
+- [Conhecer o Navega Fácil](https://xn--navegafcil-y4a.com)
 - [App Store](https://apps.apple.com/br/app/navega-f%C3%A1cil/id6807552938)
-- [Google Play](https://play.google.com/store/apps/details?id=br.com.nativacode.navegafacil)
-
-### AprovaBox
-
-Web app (PWA) de orçamentos para oficinas mecânicas e auto elétricas. O mecânico monta o orçamento no celular com catálogo de peças e mão de obra, fotos e desconto, e manda um link pelo WhatsApp. O cliente vê os itens, as fotos e o total e aprova com um toque. A oficina acompanha o serviço até a entrega, avisa o cliente quando o carro fica pronto e consulta o histórico de cada carro pela placa. Funciona em iPhone e Android pelo navegador, sem baixar da loja; o acesso é liberado pela NativaCode para cada oficina.
-
-- [AprovaBox](https://aprovabox.nativacode.com.br)
+- [Google Play](https://play.google.com/store/apps/details?id=br.com.nativacode.navegafacil&hl=pt_BR)
 
 ## Contato
 
-- [WhatsApp (47) 99665-0611](https://wa.me/5547996650611)
+- [WhatsApp (47) 92006-9763](https://wa.me/5547920069763)
 - E-mail: nativacode@gmail.com
 - [Site](https://nativacode.com.br/)
